@@ -15,6 +15,6 @@ I'm currently developing my programming and statistical modelling skills through
 - Statistical Modelling & Optimisation
 - Emerging Markets & Economic Risk
 
-### Projects
+### CV
 
-Research projects and technical documentation will be added as they are developed.
+[![CV](https://img.shields.io/badge/View_CV-PDF-00599C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Ismael_SEFIANE_CV.pdf)
